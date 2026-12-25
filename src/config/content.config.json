@@ -1,0 +1,166 @@
+{
+  "navbar": {
+    "ctaLabel": "Contáctenos",
+    "menuOpenLabel": "Abrir menú",
+    "menuCloseLabel": "Cerrar menú"
+  },
+  "hero": {
+    "eyebrow": "Consultoría administrativa y servicios empresariales · Colombia",
+    "titleLead": "Su empresa en orden,",
+    "titleHighlight": "su gestión en marcha.",
+    "description": "Acompañamos a empresas colombianas en su gestión administrativa, contable, tributaria y de talento humano. Organizamos sus procesos con rigor, cumplimos a tiempo con sus obligaciones y le entregamos información clara para que usted se concentre en hacer crecer su negocio.",
+    "primaryCta": "Agende una conversación",
+    "secondaryCta": "Ver nuestros servicios",
+    "secondaryHref": "#servicios"
+  },
+  "notice": {
+    "label": "Nueva etapa",
+    "text": "CONADSEG se renueva: nueva imagen, procesos más ágiles y el mismo compromiso de siempre.",
+    "linkLabel": "Conózcala",
+    "linkHref": "#propuesta"
+  },
+  "services": {
+    "title": "Nuestros servicios.",
+    "linkLabel": "Solicitar información",
+    "items": [
+      {
+        "label": "Consultoría administrativa",
+        "description": "Diagnóstico, organización y mejora de procesos internos. Estructuramos su operación para que cada área sepa qué hacer, cómo y cuándo."
+      },
+      {
+        "label": "Contabilidad",
+        "description": "Su contabilidad al día, con estados financieros confiables y reportes en un lenguaje que la gerencia entiende y puede usar para decidir."
+      },
+      {
+        "label": "Impuestos",
+        "description": "Declaraciones tributarias, calendario de vencimientos y atención de requerimientos de la DIAN, con aviso oportuno de cada obligación."
+      },
+      {
+        "label": "Nómina y talento humano",
+        "description": "Liquidación de nómina, seguridad social, nómina electrónica y acompañamiento en contratación y relaciones laborales."
+      },
+      {
+        "label": "Servicios empresariales",
+        "description": "Trámites ante entidades, constitución y actualización de empresas, y apoyo administrativo externo para que su equipo se enfoque en lo esencial."
+      }
+    ]
+  },
+  "experience": {
+    "eyebrow": "Enfoque y experiencia",
+    "title": "Trabajamos con empresas que necesitan orden y respaldo.",
+    "sectors": [
+      { "category": "Comercio", "name": "Comercio y distribución", "detail": "Contabilidad, impuestos y nómina" },
+      { "category": "Servicios", "name": "Servicios profesionales", "detail": "Gestión administrativa y tributaria" },
+      { "category": "Industria", "name": "Manufactura y producción", "detail": "Costos, nómina y cumplimiento" },
+      { "category": "Construcción", "name": "Construcción e inmobiliario", "detail": "Contabilidad por proyectos" },
+      { "category": "Sin ánimo de lucro", "name": "Fundaciones y ESAL", "detail": "Régimen tributario especial" }
+    ],
+    "approaches": [
+      {
+        "label": "Diagnóstico inicial",
+        "title": "Entendemos antes de proponer",
+        "description": "Revisamos el estado actual de su empresa: procesos, obligaciones pendientes y riesgos. Con esa base definimos un plan de trabajo realista."
+      },
+      {
+        "label": "Acompañamiento continuo",
+        "title": "Un equipo que conoce su operación",
+        "description": "Asignamos responsables que conocen su negocio y responden por él. Usted sabe a quién llamar y recibe respuestas concretas."
+      },
+      {
+        "label": "Cumplimiento",
+        "title": "Obligaciones al día, sin sorpresas",
+        "description": "Llevamos el control de vencimientos tributarios, laborales y societarios para que ninguna fecha le tome por sorpresa."
+      },
+      {
+        "label": "Información para decidir",
+        "title": "Reportes claros y oportunos",
+        "description": "Convertimos las cifras en información útil: indicadores, alertas y recomendaciones que apoyan la toma de decisiones."
+      }
+    ],
+    "footnote": "Atendemos empresas de distintos tamaños y sectores. Con gusto compartimos referencias verificables en una conversación."
+  },
+  "valueProposition": {
+    "eyebrow": "Por qué CONADSEG",
+    "title": "Profesionalismo con nombre propio.",
+    "description": "Nuestros clientes llegan buscando resolver un tema contable, tributario o administrativo. Se quedan porque encuentran un aliado que responde, explica y cumple.",
+    "items": [
+      {
+        "title": "Nos ponemos en sus zapatos",
+        "description": "Entendemos su negocio, su operación y a su gente. Buscamos soluciones que le faciliten el trabajo y acompañen su crecimiento."
+      },
+      {
+        "title": "Sabe quién lleva su cuenta",
+        "description": "Un profesional responsable de su empresa, con nombre y cara, y una revisión de calidad antes de cada entrega."
+      },
+      {
+        "title": "Traducimos la complejidad",
+        "description": "Interpretamos la normatividad colombiana y se la explicamos en términos de negocio: qué le afecta, cuándo y qué hacer."
+      },
+      {
+        "title": "Rigor con herramientas modernas",
+        "description": "Usamos tecnología para automatizar tareas repetitivas, reducir errores y entregarle información más rápido y con mayor control."
+      }
+    ]
+  },
+  "summary": {
+    "title": "Llévese la información resumida.",
+    "description": "Todo lo que hacemos, en un documento que puede compartir con quien toma las decisiones junto a usted.",
+    "unavailableLabel": "Solicitar por correo"
+  },
+  "regulations": {
+    "eyebrow": "Lo que su empresa enfrenta cada mes en Colombia",
+    "groups": [
+      {
+        "label": "Entidades",
+        "tags": ["DIAN", "UGPP", "Superintendencia de Sociedades", "Cámara de Comercio", "Ministerio del Trabajo", "Secretaría de Hacienda"]
+      },
+      {
+        "label": "Normatividad",
+        "tags": ["NIIF", "IVA", "Retención en la fuente", "ICA", "Información exógena", "Facturación electrónica", "Nómina electrónica", "SG-SST"]
+      }
+    ],
+    "textLead": "Calendarios y normas que cambian constantemente, con sanciones que no avisan.",
+    "textHighlight": "Nosotros lo acompañamos",
+    "textTail": "y le avisamos mientras todavía hay tiempo para decidir."
+  },
+  "finalCta": {
+    "titleLead": "Conversemos",
+    "titleTail": "sobre su empresa.",
+    "description": "Cuéntenos en qué punto está hoy y le daremos la información que necesita para tomar la mejor decisión.",
+    "ctaLabel": "Agende una conversación"
+  },
+  "contactForm": {
+    "title": "Conversemos sobre su empresa",
+    "description": "Déjenos sus datos y un asesor de CONADSEG se comunicará con usted en el siguiente día hábil.",
+    "closeLabel": "Cerrar",
+    "fields": {
+      "name": { "label": "Nombre completo", "placeholder": "Su nombre" },
+      "company": { "label": "Empresa", "placeholder": "Nombre de la empresa" },
+      "email": { "label": "Correo electrónico", "placeholder": "nombre@empresa.com" },
+      "phone": { "label": "Teléfono (opcional)", "placeholder": "+57 300 000 0000" },
+      "service": { "label": "Servicio de interés", "placeholder": "Seleccione una opción", "otherOption": "Otro / No estoy seguro" },
+      "message": { "label": "Mensaje", "placeholder": "Cuéntenos brevemente qué necesita" },
+      "consent": { "label": "Autorizo el tratamiento de mis datos personales conforme a la política de tratamiento de datos de CONADSEG Ltda." }
+    },
+    "errors": {
+      "required": "Este campo es obligatorio.",
+      "email": "Ingrese un correo electrónico válido.",
+      "phone": "Ingrese un número de teléfono válido.",
+      "messageLength": "El mensaje debe tener al menos 10 caracteres.",
+      "consent": "Debe autorizar el tratamiento de datos para continuar."
+    },
+    "submitLabel": "Enviar mensaje",
+    "submittingLabel": "Enviando…",
+    "successTitle": "¡Gracias por escribirnos!",
+    "successMessage": "Recibimos su información. Un asesor se comunicará con usted pronto.",
+    "mailtoSuccessMessage": "Abrimos su aplicación de correo con el mensaje listo. Solo debe enviarlo.",
+    "errorMessage": "No pudimos enviar su mensaje. Intente de nuevo o escríbanos directamente al correo.",
+    "resetLabel": "Enviar otro mensaje"
+  },
+  "footer": {
+    "contactTitle": "Contacto",
+    "servicesTitle": "Servicios",
+    "brochureLabel": "Portafolio de servicios",
+    "rightsLabel": "Todos los derechos reservados."
+  }
+}

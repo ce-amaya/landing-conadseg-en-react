@@ -1,0 +1,48 @@
+{
+  "company": {
+    "name": "CONADSEG Ltda.",
+    "shortName": "CONADSEG",
+    "descriptor": "Consultorías Administrativas y Servicios Empresariales",
+    "tagline": "Todo nuestro profesionalismo a su servicio.",
+    "legalLine": "CONADSEG Ltda. · Consultorías Administrativas y Servicios Empresariales"
+  },
+  "logo": {
+    "src": "",
+    "alt": "CONADSEG Ltda."
+  },
+  "contact": {
+    "email": "contacto@conadseg.com",
+    "phone": "+57 300 000 0000",
+    "phoneHref": "tel:+573000000000",
+    "whatsappHref": "https://wa.me/573000000000",
+    "address": "Dirección por confirmar",
+    "city": "Bogotá D.C.",
+    "country": "Colombia",
+    "hours": "Lunes a viernes · 8:00 a.m. – 5:00 p.m."
+  },
+  "contactForm": {
+    "endpoint": "",
+    "subjectPrefix": "Contacto desde el sitio web"
+  },
+  "navigation": [
+    { "label": "Servicios", "href": "#servicios" },
+    { "label": "Experiencia", "href": "#experiencia" },
+    { "label": "Por qué CONADSEG", "href": "#propuesta" },
+    { "label": "Normatividad", "href": "#normatividad" },
+    { "label": "Contacto", "href": "#contacto" }
+  ],
+  "social": [
+    { "label": "WhatsApp", "href": "https://wa.me/573000000000" },
+    { "label": "LinkedIn", "href": "#" },
+    { "label": "Facebook", "href": "#" }
+  ],
+  "brochure": {
+    "label": "CONADSEG en una página",
+    "meta": "PDF · Próximamente",
+    "href": ""
+  },
+  "legal": {
+    "privacyLabel": "Política de tratamiento de datos personales",
+    "privacyHref": "#"
+  }
+}

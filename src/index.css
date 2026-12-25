@@ -1,0 +1,79 @@
+@import 'tailwindcss';
+
+/*
+ * Fallback values only. The real palette lives in src/config/theme.config.json
+ * and is applied at startup by src/lib/theme.ts (overrides these on :root).
+ */
+@theme {
+  --color-primary: #1554c0;
+  --color-primary-hover: #0e3f96;
+  --color-on-primary: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f2f4f8;
+  --color-dark-section: #0a1b36;
+  --color-text-primary: #0d1726;
+  --color-text-muted: #5a6478;
+  --color-border: #dce1ea;
+  --color-text-on-dark: #f4f6fa;
+  --color-text-on-dark-muted: #a9b4c8;
+  --color-accent-on-dark: #6ea4ff;
+  --color-border-on-dark: #22365a;
+
+  --radius-brand: 0.125rem;
+
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-heading: 'Archivo', 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    background-color: var(--color-surface);
+  }
+
+  body {
+    @apply bg-surface font-sans text-text-primary antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-heading;
+  }
+
+  dialog::backdrop {
+    background: color-mix(in srgb, var(--color-dark-section) 70%, transparent);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@utility eyebrow {
+  @apply font-heading text-xs font-semibold uppercase tracking-[0.18em];
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@utility animate-rise {
+  animation: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
